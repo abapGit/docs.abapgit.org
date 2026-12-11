@@ -49,6 +49,10 @@ Can be used to set the URL to display a commit. There are default implementation
 
 This exit can be used to change the path and filename displayed in the repository view (see [#5185](https://github.com/abapGit/abapGit/issues/5185)). For example, you can implement a logic to shorten the path avoiding the output of repetitive details.
 
+### ADJUST_PULL_DECISIONS
+
+Preset the decisions of the pull popup, for example set `decision` of rows in `cs_checks-overwrite` to `zif_abapgit_definitions=>c_yes`. The exit is called at the end of the deserialize checks, before the popup, where the user can still change the preset decisions. The Flow pull page ignores them (see [#8049](https://github.com/abapGit/abapGit/pull/8049)).
+
 ### ALLOW_SAP_OBJECTS
 
 Force allowing serialization of SAP objects.
