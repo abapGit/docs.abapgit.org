@@ -107,10 +107,10 @@ order: 10
 | `ODSO` | BW: DataStore Object                                         | **Yes**                                                                                  | No                    |
 | `OTGR` | Object type group                                            | **Yes**                                                                                  | No                    |
 | `PARA` | SPA/GPA Parameters                                           | **Yes**                                                                                  | No                    |
-| `PDAC` | Standard Rule                                                | [#3914](https://github.com/abapGit/abapGit/issues/3914)                                  | No                    |
+| `PDAC` | Standard Rule                                                | **Yes**                                                                                  | No                    |
 | `PDTG` | Task Group                                                   | [#3915](https://github.com/abapGit/abapGit/issues/3915)                                  | No                    |
 | `PDTS` | Standard Task                                                | partial - [#4164](https://github.com/abapGit/abapGit/issues/4164)                        | No                    |
-| `PDWS` | Workflow templates                                           | [#154](https://github.com/abapGit/abapGit/issues/154)                                    | No                    |
+| `PDWS` | Workflow templates                                           | **Yes**                                                                                  | No                    |
 | `PERS` | Personalization object                                       | **Yes**                                                                                  | No                    |
 | `PINF` | Package interface                                            | **Yes**                                                                                  | No                    |
 | `PRAG` | Pragma in ABAP Source Code                                   | **Yes**                                                                                  | No                    |
