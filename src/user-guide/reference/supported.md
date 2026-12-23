@@ -17,7 +17,7 @@ order: 10
 | `AQSG` | ABAP Query: Functional area                                  | **Yes**                                                                                  | No                    |
 | `AREA` | BW: InfoArea                                                 | **Yes**                                                                                  | No                    |
 | `ASFC` | Field Catalog                                                | **Yes**                                                                                  | No                    |
-| `ASIS` | Archiving Information Structure                              | [#1579](https://github.com/abapGit/abapGit/issues/1579)                                  | No                    |
+| `ASIS` | Archiving Information Structure                              | **Yes**                                                                                  | No                    |
 | `AUTH` | Authorization Check Fields                                   | **Yes**                                                                                  | No                    |
 | `AVAR` | Activation Variants for Assertions and Breakpoints           | **Yes**                                                                                  | No                    |
 | `AVAS` | Classification                                               | **Yes**                                                                                  | No                    |
