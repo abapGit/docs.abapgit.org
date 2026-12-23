@@ -109,7 +109,7 @@ order: 10
 | `PARA` | SPA/GPA Parameters                                           | **Yes**                                                                                  | No                    |
 | `PDAC` | Standard Rule                                                | **Yes**                                                                                  | No                    |
 | `PDTG` | Task Group                                                   | [#3915](https://github.com/abapGit/abapGit/issues/3915)                                  | No                    |
-| `PDTS` | Standard Task                                                | partial - [#4164](https://github.com/abapGit/abapGit/issues/4164)                        | No                    |
+| `PDTS` | Standard Task                                                | **Yes**                                                                                  | No                    |
 | `PDWS` | Workflow templates                                           | **Yes**                                                                                  | No                    |
 | `PERS` | Personalization object                                       | **Yes**                                                                                  | No                    |
 | `PINF` | Package interface                                            | **Yes**                                                                                  | No                    |
