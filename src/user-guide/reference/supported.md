@@ -108,7 +108,7 @@ order: 10
 | `OTGR` | Object type group                                            | **Yes**                                                                                  | No                    |
 | `PARA` | SPA/GPA Parameters                                           | **Yes**                                                                                  | No                    |
 | `PDAC` | Standard Rule                                                | **Yes**                                                                                  | No                    |
-| `PDTG` | Task Group                                                   | [#3915](https://github.com/abapGit/abapGit/issues/3915)                                  | No                    |
+| `PDTG` | Task Group                                                   | **Yes**                                                                                  | No                    |
 | `PDTS` | Standard Task                                                | **Yes**                                                                                  | No                    |
 | `PDWS` | Workflow templates                                           | **Yes**                                                                                  | No                    |
 | `PERS` | Personalization object                                       | **Yes**                                                                                  | No                    |
