@@ -17,13 +17,13 @@ order: 10
 | `AQSG` | ABAP Query: Functional area                                  | **Yes**                                                                                  | No                    |
 | `AREA` | BW: InfoArea                                                 | **Yes**                                                                                  | No                    |
 | `ASFC` | Field Catalog                                                | **Yes**                                                                                  | No                    |
-| `ASIS` | Archiving Information Structure                              | [#1579](https://github.com/abapGit/abapGit/issues/1579)                                  | No                    |
+| `ASIS` | Archiving Information Structure                              | **Yes**                                                                                  | No                    |
 | `AUTH` | Authorization Check Fields                                   | **Yes**                                                                                  | No                    |
 | `AVAR` | Activation Variants for Assertions and Breakpoints           | **Yes**                                                                                  | No                    |
 | `AVAS` | Classification                                               | **Yes**                                                                                  | No                    |
 | `BDEF` | Behaviour Definition                                         | **Yes**                                                                                  | **Yes**               |
 | `BGQC` | Background Processing Context                                | **Yes**, [AFF](https://github.com/SAP/abap-file-formats/tree/main/file-formats/bgqc)     | **Yes**               |
-| `BMFR` | Application Component                                        | [#2108](https://github.com/abapGit/abapGit/issues/2108)                                  | No                    |
+| `BMFR` | Application Component                                        | **Yes**                                                                                  | No                    |
 | `BOBF` | BOPF: Business Object Model                                  | [#165](https://github.com/abapGit/abapGit/issues/165)                                    | No                    |
 | `CDBO` | Custom Data Browser Object                                   | **Yes**, [AFF](https://github.com/SAP/abap-file-formats/tree/main/file-formats/cdbo)     | **Yes**               |
 | `CHAR` | Object characteristic                                        | **Yes**                                                                                  | No                    |
